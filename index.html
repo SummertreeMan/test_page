@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>개띠모임 Golf 동호회 - 7082 띠동갑 화합</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700&family=Pretendard:wght@400;600;700&display=swap');
+        
+        :root {
+            --forest-green: #1a4731;
+            --amber-gold: #d4af37;
+        }
+
+        body {
+            font-family: 'Pretendard', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .font-serif {
+            font-family: 'Noto+Serif+KR', serif;
+        }
+
+        .bg-forest { background-color: var(--forest-green); }
+        .text-forest { color: var(--forest-green); }
+        .bg-gold { background-color: var(--amber-gold); }
+        .text-gold { color: var(--amber-gold); }
+        .border-gold { border-color: var(--amber-gold); }
+
+        .hero-section {
+            background: linear-gradient(rgba(26, 71, 49, 0.85), rgba(26, 71, 49, 0.85)), 
+                        url('https://images.unsplash.com/photo-1535131749006-b7f58c99034b?auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .logo-placeholder {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 4px solid var(--amber-gold);
+            margin: 0 auto;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+
+        /* 통일된 컨테이너 설정 */
+        .content-container {
+            max-width: 80rem; /* 1280px (max-w-7xl) */
+            margin-left: auto;
+            margin-right: auto;
+            padding-left: 1.5rem;
+            padding-right: 1.5rem;
+        }
+    </style>
+</head>
+<body class="bg-slate-50">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-forest rounded-full flex items-center justify-center text-white">
+                    <i class="fas fa-dog"></i>
+                </div>
+                <span class="text-xl font-bold text-forest uppercase tracking-tight">개띠모임 <span class="text-gold">GOLF</span></span>
+            </div>
+            <div class="hidden md:flex items-center gap-8 font-semibold text-gray-700">
+                <a href="#about" class="hover:text-forest transition">소개</a>
+                <a href="#schedule" class="hover:text-forest transition">일정</a>
+                <a href="#features" class="hover:text-forest transition">특징</a>
+                <a href="#join" class="bg-forest text-white px-6 py-2.5 rounded-full hover:bg-opacity-90 transition shadow-lg shadow-green-900/20">가입 신청</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section pt-40 pb-32 text-center text-white">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="logo-placeholder mb-10 overflow-hidden relative">
+                <img src="https://api.typedream.com/v0/generate/image?prompt=Modern%20round%20golf%20club%20logo%20with%20a%20noble%20Jindo%20dog%20silhouette%20in%20gold%20and%20forest%20green%20colors,%20crossed%20golf%20clubs" 
+                     alt="개띠모임 GOLF 로고" class="w-full h-full object-cover" onerror="this.src='https://via.placeholder.com/180/FFFFFF/1A4731?text=DG+GOLF'">
+            </div>
+            
+            <h2 class="text-gold font-bold tracking-[0.2em] mb-4 uppercase">1970 & 1982 Dog Year Golfer</h2>
+            <h1 class="text-4xl md:text-6xl font-serif font-bold mb-8 leading-tight">
+                70년생의 관록, 82년생의 패기!<br>개띠라서 더 즐거운 <span class="text-gold italic">굿샷!</span>
+            </h1>
+            <p class="text-xl text-gray-200 mb-12 max-w-2xl mx-auto leading-relaxed">
+                12년의 세월을 필드 위에서 하나로 묶다.<br>우리는 '개띠'라는 이름으로 뭉친 특별한 골프 동호회입니다.
+            </p>
+            <a href="#join" class="bg-gold hover:scale-105 transition-transform text-forest font-bold px-10 py-5 rounded-xl text-lg shadow-2xl">
+                지금 바로 가입 신청하기
+            </a>
+        </div>
+    </header>
+
+    <!-- About Section (두 번째 화면) -->
+    <section id="about" class="py-24">
+        <div class="content-container">
+            <div class="text-center mb-20">
+                <span class="text-forest font-bold border-b-2 border-gold pb-2 uppercase tracking-widest text-sm">About Us</span>
+                <h2 class="text-4xl font-bold mt-6">띠동갑 케미스트리: 필드 위의 특별한 인연</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="bg-white p-10 rounded-3xl shadow-xl border border-gray-100 card-hover">
+                    <div class="w-16 h-16 bg-forest/10 rounded-2xl flex items-center justify-center text-forest text-2xl mb-8">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">특별한 네트워크</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        구력 넘치는 70 형님·언니들의 노하우와 82 동생들의 트렌디한 골프 에너지가 만나 환상적인 호흡을 자랑합니다.
+                    </p>
+                </div>
+                <div class="bg-white p-10 rounded-3xl shadow-xl border border-gray-100 card-hover">
+                    <div class="w-16 h-16 bg-forest/10 rounded-2xl flex items-center justify-center text-forest text-2xl mb-8">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">품격 있는 사교</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        실력보다 매너를 우선합니다. 비즈니스 인맥을 넘어 평생의 라운딩 파트너를 만날 수 있는 고품격 매너 모임입니다.
+                    </p>
+                </div>
+                <div class="bg-white p-10 rounded-3xl shadow-xl border border-gray-100 card-hover">
+                    <div class="w-16 h-16 bg-forest/10 rounded-2xl flex items-center justify-center text-forest text-2xl mb-8">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">체계적인 운영</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        연간 일정 선확정과 공정한 조 편성을 통해 모든 회원이 소외됨 없이 즐겁게 라운딩을 즐길 수 있도록 돕습니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule & Target (세 번째 화면 - 이미지 및 매너샷 배너 삭제됨) -->
+    <section id="schedule" class="py-24 bg-forest text-white overflow-hidden relative">
+        <div class="content-container relative z-10">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold mb-6 leading-tight">개띠라면 누구나,<br><span class="text-gold font-serif">망설이지 말고 합류하세요.</span></h2>
+                    <p class="text-gray-300 text-lg">바쁜 일상 속, 월 1회 필드 위에서의 힐링을 약속합니다.</p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="p-8 bg-white/5 rounded-3xl border border-white/10 text-center">
+                        <div class="text-4xl text-gold font-bold mb-4">70 / 82</div>
+                        <h4 class="text-xl font-bold mb-2">참가 대상</h4>
+                        <p class="text-gray-400 text-sm">1970년생(경술년)<br>1982년생(임술년)</p>
+                    </div>
+                    <div class="p-8 bg-white/5 rounded-3xl border border-white/10 text-center">
+                        <div class="text-4xl text-gold mb-4"><i class="fas fa-calendar-alt"></i></div>
+                        <h4 class="text-xl font-bold mb-2">정기 모임</h4>
+                        <p class="text-gray-400 text-sm">매월 셋째 주 토요일<br>(연간 일정 운영)</p>
+                    </div>
+                    <div class="p-8 bg-white/5 rounded-3xl border border-white/10 text-center">
+                        <div class="text-4xl text-gold mb-4"><i class="fas fa-map-pin"></i></div>
+                        <h4 class="text-xl font-bold mb-2">주요 장소</h4>
+                        <p class="text-gray-400 text-sm">수도권 인근<br>명문 골프장 위주</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Decorative bg -->
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-gold/5 -skew-x-12 translate-x-1/2"></div>
+    </section>
+
+    <!-- Join Form (마지막 화면) -->
+    <section id="join" class="py-24">
+        <div class="content-container">
+            <div class="max-w-5xl mx-auto bg-white rounded-[40px] shadow-2xl overflow-hidden flex flex-col md:flex-row">
+                <div class="md:w-1/3 bg-forest p-12 text-white flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-3xl font-bold mb-6">가입 신청</h2>
+                        <p class="text-gray-300 leading-relaxed">
+                            개띠 골퍼들의 새로운 라운딩, 지금 시작하세요! 
+                            정보를 남겨주시면 운영진이 정성껏 안내해 드립니다.
+                        </p>
+                    </div>
+                    <div class="mt-12 space-y-4">
+                        <p class="flex items-center gap-3"><i class="fas fa-check text-gold"></i> 신입 회원 환영</p>
+                        <p class="flex items-center gap-3"><i class="fas fa-check text-gold"></i> 부부 동반 환영</p>
+                        <p class="flex items-center gap-3"><i class="fas fa-check text-gold"></i> 초보 매너 골퍼 환영</p>
+                    </div>
+                </div>
+                <div class="md:w-2/3 p-12">
+                    <form id="registrationForm" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 mb-2">성함</label>
+                                <input type="text" required class="w-full bg-gray-50 border-0 rounded-xl px-5 py-4 focus:ring-2 focus:ring-forest" placeholder="성함을 입력하세요">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 mb-2">출생연도</label>
+                                <select class="w-full bg-gray-50 border-0 rounded-xl px-5 py-4 focus:ring-2 focus:ring-forest text-gray-700">
+                                    <option value="70">1970년생 (경술년)</option>
+                                    <option value="82" selected>1982년생 (임술년)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">연락처</label>
+                            <input type="tel" required class="w-full bg-gray-50 border-0 rounded-xl px-5 py-4 focus:ring-2 focus:ring-forest" placeholder="010-0000-0000">
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 mb-2">평균 타수(핸디)</label>
+                                <input type="number" class="w-full bg-gray-50 border-0 rounded-xl px-5 py-4 focus:ring-2 focus:ring-forest" placeholder="예: 90">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 mb-2">거주 지역</label>
+                                <input type="text" class="w-full bg-gray-50 border-0 rounded-xl px-5 py-4 focus:ring-2 focus:ring-forest" placeholder="예: 서울 강남">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">한 줄 포부</label>
+                            <textarea class="w-full bg-gray-50 border-0 rounded-xl px-5 py-4 focus:ring-2 focus:ring-forest h-32" placeholder="동호회에서 기대하는 점을 적어주세요!"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-forest text-gold font-bold py-5 rounded-xl text-lg hover:bg-opacity-95 shadow-xl transition active:scale-[0.98]">
+                            가입 신청 완료하기
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-100 py-16 text-center">
+        <div class="content-container">
+            <div class="flex items-center justify-center gap-2 mb-8">
+                <div class="w-8 h-8 bg-forest rounded-full flex items-center justify-center text-white text-xs">
+                    <i class="fas fa-dog"></i>
+                </div>
+                <span class="text-xl font-bold text-forest uppercase">개띠모임 <span class="text-gold">GOLF</span></span>
+            </div>
+            
+            <div class="flex justify-center gap-8 mb-8 text-2xl text-gray-400">
+                <a href="#" class="hover:text-forest transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-forest transition"><i class="fas fa-comment text-gold"></i></a>
+                <a href="#" class="hover:text-forest transition"><i class="fas fa-envelope"></i></a>
+            </div>
+            
+            <p class="text-gray-500 mb-2 italic font-medium">"개띠라서 더 즐거운 굿샷!"</p>
+            <p class="text-gray-400 text-sm">© 2024 개띠모임 GOLF. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const modal = document.createElement('div');
+            modal.className = 'fixed inset-0 flex items-center justify-center z-[100] px-6';
+            modal.innerHTML = `
+                <div class="absolute inset-0 bg-black/60 backdrop-blur-sm"></div>
+                <div class="bg-white rounded-3xl p-10 max-w-sm w-full relative z-10 text-center shadow-2xl">
+                    <div class="w-20 h-20 bg-green-100 text-green-600 rounded-full flex items-center justify-center text-4xl mx-auto mb-6">
+                        <i class="fas fa-paper-plane"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">신청이 완료되었습니다!</h3>
+                    <p class="text-gray-600 mb-8 leading-relaxed text-sm">운영진이 입력하신 연락처로 빠른 시일 내에 안내 문자를 드리겠습니다.</p>
+                    <button onclick="this.closest('.fixed').remove()" class="w-full bg-forest text-gold font-bold py-4 rounded-xl">확인</button>
+                </div>
+            `;
+            document.body.appendChild(modal);
+            this.reset();
+        });
+    </script>
+</body>
+</html>
